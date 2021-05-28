@@ -3,10 +3,10 @@
 
 ***
 ## 永久地址（大陆用户需科学上网）
-https://webcomic.icu
+http://hdcomic.space
 
 ### 当前可用地址
-https://boylovemh.fun
+http://hdcomic.com
 
 ***
 
