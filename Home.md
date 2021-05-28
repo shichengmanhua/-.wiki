@@ -3,10 +3,10 @@
 
 ***
 ## 永久地址（大陆用户需科学上网）
-http://hdcomic.space
+https://hdcomic.space
 
 ### 当前可用地址
-http://hdcomic.com
+https://hdcomic.com
 
 ***
 
